@@ -30,12 +30,12 @@ public class SecurityConfig {
 
                 .authorizeHttpRequests(auth -> auth
 
-                        // CONSULTAS PÚBLICAS
+                        // CONSULTAS PÃšBLICAS
                         .requestMatchers(HttpMethod.GET,
-                                "/api/productos/**")
+                                "/api/reportes/**")
                         .permitAll()
 
-                        // TODO LO DEMÁS REQUIERE JWT
+                        // TODO LO DEMÃS REQUIERE JWT
                         .anyRequest()
                         .authenticated()
                 )
